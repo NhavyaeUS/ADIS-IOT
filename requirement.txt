@@ -1,0 +1,18 @@
+# Python backend has been REMOVED.
+# No server requirements remain.
+#
+# All backend logic is now handled by:
+#   - Firebase Realtime Database (cloud)
+#   - Mobile App (timer, reminders, screen control)
+#   - ESP32 (UI rendering, sensor events)
+#
+# To set up Firebase:
+#   1. Create a project at https://console.firebase.google.com
+#   2. Enable "Realtime Database" and choose a region
+#   3. Copy your database URL into esp32_ui.ino → FIREBASE_HOST
+#   4. Copy your database secret into esp32_ui.ino → FIREBASE_AUTH
+#      (or set rules to public for prototyping)
+#
+# Mobile App dependencies (add to your iOS/Android project):
+#   iOS  : FirebaseDatabase via Swift Package Manager
+#   Android : com.google.firebase:firebase-database-ktx
